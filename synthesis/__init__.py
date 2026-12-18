@@ -1,0 +1,1 @@
+"""CSRFlow synthetic benchmark generator."""
